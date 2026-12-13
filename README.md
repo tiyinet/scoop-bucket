@@ -1,8 +1,8 @@
 # 芽朵软件 Scoop Bucket
 
-Windows 软件的 [Scoop](https://scoop.sh) 安装源，收录芽朵软件出品的五款桌面软件：两款桌面宠物游戏、宠物店管理系统、GEO 搜索曝光系统、酒店管理系统。
+Windows 软件的 [Scoop](https://scoop.sh) 安装源，收录芽朵软件出品的六款桌面软件：两款桌面宠物游戏、宠物店管理系统、GEO 搜索曝光系统、酒店管理系统、看图软件。
 
-Windows software bucket for [Scoop](https://scoop.sh). Five desktop applications: two desktop pet games, a pet shop management system, a GEO / AI search visibility platform, and a hotel PMS.
+Windows software bucket for [Scoop](https://scoop.sh). Six desktop applications: two desktop pet games, a pet shop management system, a GEO / AI search visibility platform, a hotel PMS, and an image viewer.
 
 ---
 
@@ -18,6 +18,7 @@ scoop install yaduo/mengchongcz      # 萌宠出征 桌面宠物割草
 scoop install yaduo/mengchongboss    # 萌宠老板 宠物店管理系统
 scoop install yaduo/geobaping        # GEO霸屏 搜索曝光系统
 scoop install yaduo/yaduohotel       # 芽朵 酒店管理系统
+scoop install yaduo/kantu            # AI全能看图王 看图软件
 
 # 3. 升级 (update)
 scoop update; scoop update *
@@ -38,6 +39,7 @@ Requires Windows 10/11 and PowerShell 5.1+. All packages are freeware and instal
 | `mengchongboss` | 萌宠老板 | 2.0.15 | 宠物店管理系统 · Pet Shop Management System |
 | `geobaping` | GEO霸屏 | 2.0.0 | GEO 搜索曝光与 SEO 收录系统 · AI Search Visibility |
 | `yaduohotel` | 芽朵 | 2.0.0 | 酒店 / 民宿管理系统 · Hotel PMS |
+| `kantu` | AI全能看图王 | 0.1.0 | Windows 看图软件 · 118 种格式 PSD/HEIC/RAW/DWG/PDF · Image Viewer |
 
 ---
 
@@ -115,6 +117,7 @@ Manifest 结构遵循 Scoop 官方规范，安装方式为 NSIS 静默安装（`
 | 萌宠老板官网 | <https://www.mcleyuan.com> |
 | 芽朵官网 | <https://www.yaduoo.cn> |
 | GEO霸屏官网 | <https://yaduoo.cn> |
+| AI全能看图王官网 | <https://kantu.yaduoo.cn> |
 | GitHub 源码与发布 | <https://github.com/tiyinet> |
 | Gitee 镜像 | <https://gitee.com/yaduocn> |
 | GitCode 镜像 | <https://gitcode.com/tiyinet> |
